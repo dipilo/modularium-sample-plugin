@@ -1,0 +1,15 @@
+{
+	"apiVersion": 1,
+	"id": "sample-plugin",
+	"name": "Sample Plugin",
+	"version": "0.1.0",
+	"description": "Demonstrates the Modularium plugin API.",
+	"author": "dipilo",
+	"authorUrl": "https://github.com/dipilo",
+	"fundingUrl": "",
+	"minAppVersion": "0.4.0",
+	"entry": { "type": "js", "entry": "plugin.js" },
+	"actions": [
+		{ "id": "ping", "title": "Ping", "description": "Returns pong" }
+	]
+}

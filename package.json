@@ -1,0 +1,23 @@
+{
+	"name": "modularium-sample-plugin",
+	"version": "0.1.0",
+	"description": "Sample plugin for Modularium",
+	"main": "plugin.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"version": "node version-bump.mjs && git add modularium-plugin.json versions.json"
+	},
+	"keywords": [
+		"modularium",
+		"minecraft",
+		"plugin"
+	],
+	"license": "MIT",
+	"devDependencies": {
+		"esbuild": "0.25.5",
+		"modularium": "github:dipilo/modularium-api",
+		"typescript": "^5.8.3"
+	}
+}
